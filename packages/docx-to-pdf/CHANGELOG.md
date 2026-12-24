@@ -1,5 +1,12 @@
 # @docx-editor.dev/docx-to-pdf
 
+## 2.47.0
+
+### Patch Changes
+
+- 84522b1: PDF export converts a repeated GIF once per image object. Different picture effects can require separate conversions.
+- Updated dependencies: @docx-editor.dev/core@2.47.0, @docx-editor.dev/fonts-cjk@2.47.0, @docx-editor.dev/fonts@2.47.0, @docx-editor.dev/pro@2.47.0
+
 ## 2.46.0
 
 ### Patch Changes
